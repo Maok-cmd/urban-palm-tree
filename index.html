@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaIoT Platform – Connecter, Analyser, Agir</title>
+  <meta name="description" content="Plateforme IoT professionnelle pour connecter vos objets, analyser les données en temps réel et automatiser vos opérations." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- HEADER / NAVIGATION -->
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="#hero" class="brand">
+          <span class="brand-logo">◎</span>
+          <span class="brand-text">
+            <span class="brand-name">NovaIoT</span>
+            <span class="brand-tagline">Internet of Things Platform</span>
+          </span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Ouvrir le menu de navigation">
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </button>
+
+        <nav class="main-nav">
+          <a href="#platform">Plateforme</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#smarthome">Smart Home</a>
+          <a href="#features">Fonctionnalités</a>
+          <a href="#resources">Ressources</a>
+          <a href="#contact" class="btn btn-small btn-outline">Demander une démo</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-content" data-fade-in>
+          <p class="eyebrow">Plateforme IoT d’entreprise</p>
+          <h1 class="hero-title-animated">
+            Connectez vos objets, débloquez la valeur de vos données.
+          </h1>
+          <p class="hero-subtitle">
+            NovaIoT unifie capteurs, passerelles et applications métiers dans une seule
+            plateforme sécurisée pour superviser, analyser et automatiser vos opérations en temps réel.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn">Planifier une démo</a>
+            <a href="#smarthome" class="btn btn-ghost">Voir la maison connectée</a>
+          </div>
+          <div class="hero-meta">
+            <span>Temps réel &amp; haute disponibilité</span>
+            <span>Chiffrement de bout en bout</span>
+            <span>Déploiements multi-sites</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-fade-in>
+          <div class="hero-card hero-card-main">
+            <h2>Vue globale de vos assets</h2>
+            <p>3 248 devices en ligne · 27 sites · 5 pays</p>
+            <div class="hero-metrics">
+              <div class="metric">
+                <span class="metric-label">Énergie (24h)</span>
+                <span class="metric-value metric-counter" data-target="-18">‑18%</span>
+              </div>
+              <div class="metric">
+                <span class="metric-label">Alertes critiques</span>
+                <span class="metric-value metric-critical metric-counter" data-target="3">3</span>
+              </div>
+              <div class="metric">
+                <span class="metric-label">Disponibilité</span>
+                <span class="metric-value metric-counter" data-target="99.95">99,95%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card hero-card-secondary">
+            <h3>Flux temps réel</h3>
+            <ul class="stream-list" id="hero-stream">
+              <li>
+                <span class="badge badge-online pulse"></span>
+                Capteur T° · Entrepôt Lyon · 4,2 °C
+              </li>
+              <li>
+                <span class="badge badge-online pulse"></span>
+                Vibration moteur · Ligne 3 · normal
+              </li>
+              <li>
+                <span class="badge badge-warning pulse-soft"></span>
+                CO₂ · Bâtiment B · seuil proche
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION PLATEFORME -->
+    <section id="platform" class="section section-alt">
+      <div class="container two-column">
+        <div class="section-intro" data-fade-in>
+          <p class="eyebrow">Plateforme unifiée</p>
+          <h2>Pilotez l’ensemble du cycle de vie IoT depuis un seul tableau de bord.</h2>
+          <p>
+            De l’onboarding automatique des devices au monitoring temps réel et à
+            l’analytics avancé, NovaIoT centralise tout ce dont vos équipes ont besoin pour
+            passer de la donnée brute à des décisions exploitables.
+          </p>
+        </div>
+        <div class="platform-grid" data-fade-in>
+          <article class="platform-card card-lift">
+            <h3>Device Management</h3>
+            <p>
+              Provisionnez, configurez et mettez à jour vos capteurs à distance, avec
+              inventaire complet, groupes logiques et mises à jour OTA.
+            </p>
+          </article>
+          <article class="platform-card card-lift">
+            <h3>Data Pipeline</h3>
+            <p>
+              Ingestions haute fréquence, normalisation, règles métier et routage vers vos
+              systèmes existants (data lake, CMMS, ERP).
+            </p>
+          </article>
+          <article class="platform-card card-lift">
+            <h3>Analytics &amp; alertes</h3>
+            <p>
+              Dashboards personnalisables, détection d’anomalies et alertes temps réel par
+              e‑mail, SMS ou webhooks.
+            </p>
+          </article>
+          <article class="platform-card card-lift">
+            <h3>Sécurité &amp; conformité</h3>
+            <p>
+              Authentification forte, chiffrement des flux, gestion des rôles et
+              journalisation complète pour répondre aux exigences de conformité.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION SMART HOME / IOT MAISON -->
+    <section id="smarthome" class="section">
+      <div class="container">
+        <div class="section-header" data-fade-in>
+          <p class="eyebrow">Smart Home pilotée par NovaIoT</p>
+          <h2>Supervisez et contrôlez votre maison connectée.</h2>
+          <p>
+            Ce tableau de bord illustre une intégration typique d’une maison intelligente,
+            avec capteurs de température, humidité, humidité de sol, fuite de gaz, contrôle
+            de l’éclairage et détection PIR déclenchée par caméra.
+          </p>
+        </div>
+
+        <div class="smarthome-layout">
+          <!-- Colonne capteurs -->
+          <div class="smarthome-column" data-fade-in>
+            <h3>Capteurs</h3>
+
+            <article class="sensor-card card-lift">
+              <header class="sensor-header">
+                <span class="sensor-icon sensor-temp"></span>
+                <div>
+                  <h4>Température ambiante</h4>
+                  <p class="sensor-location">Salon</p>
+                </div>
+              </header>
+              <div class="sensor-main">
+                <div class="sensor-value">
+                  <span id="temp-value">22.4</span>
+                  <span class="sensor-unit">°C</span>
+                </div>
+                <div class="sensor-bar">
+                  <div id="temp-bar" class="sensor-bar-fill"></div>
+                </div>
+              </div>
+              <p class="sensor-status" id="temp-status">Confort thermique stable.</p>
+            </article>
+
+            <article class="sensor-card card-lift">
+              <header class="sensor-header">
+                <span class="sensor-icon sensor-humidity"></span>
+                <div>
+                  <h4>Humidité de l’air</h4>
+                  <p class="sensor-location">Salon</p>
+                </div>
+              </header>
+              <div class="sensor-main">
+                <div class="sensor-value">
+                  <span id="humidity-value">48</span>
+                  <span class="sensor-unit">%</span>
+                </div>
+                <div class="sensor-bar">
+                  <div id="humidity-bar" class="sensor-bar-fill"></div>
+                </div>
+              </div>
+              <p class="sensor-status" id="humidity-status">Niveau d’humidité optimal.</p>
+            </article>
+
+            <article class="sensor-card card-lift">
+              <header class="sensor-header">
+                <span class="sensor-icon sensor-soil"></span>
+                <div>
+                  <h4>Humidité du sol</h4>
+                  <p class="sensor-location">Jardin</p>
+                </div>
+              </header>
+              <div class="sensor-main">
+                <div class="sensor-value">
+                  <span id="soil-value">62</span>
+                  <span class="sensor-unit">%</span>
+                </div>
+                <div class="sensor-bar">
+                  <div id="soil-bar" class="sensor-bar-fill"></div>
+                </div>
+              </div>
+              <div class="sensor-row">
+                <p class="sensor-status" id="soil-status">Sol correctement arrosé.</p>
+                <div class="actuator-chip" id="pump-chip">
+                  <span class="chip-dot"></span>
+                  Pompe à eau
+                  <span class="chip-state" id="pump-state">Auto</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="sensor-card card-lift">
+              <header class="sensor-header">
+                <span class="sensor-icon sensor-gas"></span>
+                <div>
+                  <h4>Capteur de fuite de gaz</h4>
+                  <p class="sensor-location">Cuisine</p>
+                </div>
+              </header>
+              <div class="sensor-main">
+                <div class="sensor-value">
+                  <span id="gas-value">Normal</span>
+                </div>
+              </div>
+              <p class="sensor-status" id="gas-status">Aucune fuite détectée.</p>
+            </article>
+          </div>
+
+          <!-- Colonne actionneurs -->
+          <div class="smarthome-column" data-fade-in>
+            <h3>Actionneurs &amp; scénarios</h3>
+
+            <article class="sensor-card card-lift">
+              <header class="sensor-header">
+                <span class="sensor-icon sensor-light"></span>
+                <div>
+                  <h4>Lumières à distance</h4>
+                  <p class="sensor-location">Salon · Chambre · Extérieur</p>
+                </div>
+              </header>
+              <div class="actuator-grid">
+                <button class="toggle-btn" data-light="living">Salon</button>
+                <button class="toggle-btn" data-light="bedroom">Chambre</button>
+                <button class="toggle-btn" data-light="outdoor">Extérieur</button>
+              </div>
+              <p class="sensor-status" id="lights-status">
+                Contrôlez vos éclairages à distance ou intégrez-les dans vos scénarios IoT.
+              </p>
+            </article>
+
+            <article class="sensor-card card-lift">
+              <header class="sensor-header">
+                <span class="sensor-icon sensor-pir"></span>
+                <div>
+                  <h4>Caméra &amp; détection PIR</h4>
+                  <p class="sensor-location">Entrée principale</p>
+                </div>
+              </header>
+              <div class="pir-layout">
+                <div class="pir-viewport" id="pir-viewport">
+                  <div class="pir-placeholder">
+                    <span class="pir-led" id="pir-led"></span>
+                    <span class="pir-label" id="pir-label">Caméra en veille</span>
+                  </div>
+                </div>
+                <div class="pir-controls">
+                  <button class="btn btn-small pir-toggle" id="camera-toggle">
+                    Activer la caméra
+                  </button>
+                  <p class="sensor-status" id="pir-status">
+                    Le capteur PIR ne déclenche des détections que lorsque la caméra est activée.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="sensor-card card-lift">
+              <header class="sensor-header">
+                <span class="sensor-icon sensor-automation"></span>
+                <div>
+                  <h4>Scénarios automatisés</h4>
+                  <p class="sensor-location">Exemple de règles NovaIoT</p>
+                </div>
+              </header>
+              <ul class="automation-list">
+                <li>Si humidité du sol &lt; 35 % → activer la pompe jusqu’à 55 %.</li>
+                <li>Si fuite de gaz détectée → couper gaz + allumer lumières + alerte.</li>
+                <li>Si caméra activée &amp; mouvement PIR → notifier et enregistrer l’événement.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION SOLUTIONS -->
+    <section id="solutions" class="section section-alt">
+      <div class="container">
+        <div class="section-header" data-fade-in>
+          <p class="eyebrow">Solutions par secteur</p>
+          <h2>Des cas d’usage IoT prêts pour la production.</h2>
+          <p>
+            Accélérez vos projets grâce à des solutions verticalisées couvrant les
+            principaux cas d’usage IoT : industrie, smart building et smart city.
+          </p>
+        </div>
+
+        <div class="solutions-grid" data-fade-in>
+          <article class="solution-card card-lift">
+            <h3>Industrie 4.0</h3>
+            <p>
+              Surveillez vos lignes de production, anticipiez les pannes et réduisez les
+              temps d’arrêt grâce à la maintenance prédictive.
+            </p>
+            <ul class="tag-list">
+              <li>Condition monitoring</li>
+              <li>OEE en temps réel</li>
+              <li>Vibrations &amp; T°</li>
+            </ul>
+          </article>
+
+          <article class="solution-card card-lift">
+            <h3>Smart Building</h3>
+            <p>
+              Optimisez le confort et la consommation énergétique de vos bâtiments avec
+              des scénarios intelligents et des tableaux de bord dédiés.
+            </p>
+            <ul class="tag-list">
+              <li>HVAC &amp; énergie</li>
+              <li>Qualité de l’air</li>
+              <li>Occupation des espaces</li>
+            </ul>
+          </article>
+
+          <article class="solution-card card-lift">
+            <h3>Smart City</h3>
+            <p>
+              Connectez éclairage, parkings et capteurs urbains pour offrir des services
+              plus efficaces et durables aux citoyens.
+            </p>
+            <ul class="tag-list">
+              <li>Éclairage public</li>
+              <li>Stationnement</li>
+              <li>Environnement</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION FONCTIONNALITÉS CLÉS -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header" data-fade-in>
+          <p class="eyebrow">Fonctionnalités clés</p>
+          <h2>Tout ce qu’une vraie plateforme IoT doit offrir.</h2>
+        </div>
+
+        <div class="features-grid" data-fade-in>
+          <article class="feature-item card-lift">
+            <h3>Connectivité multi-protocoles</h3>
+            <p>MQTT, HTTP, LoRaWAN, NB-IoT, Modbus et plus encore via nos connecteurs.</p>
+          </article>
+          <article class="feature-item card-lift">
+            <h3>Scalabilité horizontale</h3>
+            <p>Architecture cloud-native pour gérer des millions de messages par seconde.</p>
+          </article>
+          <article class="feature-item card-lift">
+            <h3>Règles low-code</h3>
+            <p>Créez des workflows métiers visuels sans écrire une seule ligne de code.</p>
+          </article>
+          <article class="feature-item card-lift">
+            <h3>APIs &amp; intégrations</h3>
+            <p>Exposez vos données via REST et Webhooks pour connecter vos outils métiers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION RESSOURCES -->
+    <section id="resources" class="section section-alt">
+      <div class="container two-column">
+        <div class="section-intro" data-fade-in>
+          <p class="eyebrow">Ressources</p>
+          <h2>Accélérez votre roadmap IoT.</h2>
+          <p>
+            Guides techniques, architectures de référence et exemples de tableaux de bord
+            pour lancer vos premiers POC en quelques jours.
+          </p>
+        </div>
+        <div class="resource-list" data-fade-in>
+          <article class="resource-item card-lift">
+            <h3>Guide de démarrage rapide</h3>
+            <p>Onboarding d’un parc de 1000 capteurs en moins d’une journée.</p>
+          </article>
+          <article class="resource-item card-lift">
+            <h3>Modèles de dashboards</h3>
+            <p>Templates prêts à l’emploi pour industrie, bâtiment et ville connectée.</p>
+          </article>
+          <article class="resource-item card-lift">
+            <h3>API Cookbook</h3>
+            <p>Exemples d’intégration vers vos systèmes existants.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION CONTACT / DEMO -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="section-intro" data-fade-in>
+          <p class="eyebrow">Parlons de votre projet</p>
+          <h2>Demandez une démo personnalisée NovaIoT.</h2>
+          <p>
+            Partagez quelques informations sur votre contexte, et une équipe IoT vous
+            recontactera sous 24 h avec une démo adaptée à vos cas d’usage.
+          </p>
+        </div>
+
+        <form class="contact-form" id="demo-form" data-fade-in>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Nom complet</label>
+              <input type="text" id="name" name="name" placeholder="Alex Dupont" required />
+            </div>
+            <div class="form-field">
+              <label for="email">E‑mail professionnel</label>
+              <input type="email" id="email" name="email" placeholder="vous@entreprise.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="company">Entreprise</label>
+              <input type="text" id="company" name="company" placeholder="Nom de l’entreprise" />
+            </div>
+            <div class="form-field">
+              <label for="role">Rôle</label>
+              <input type="text" id="role" name="role" placeholder="Responsable innovation, CTO..." />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="usecase">Cas d’usage principal</label>
+            <select id="usecase" name="usecase">
+              <option value="">Sélectionner…</option>
+              <option value="industry">Industrie 4.0</option>
+              <option value="building">Smart Building</option>
+              <option value="city">Smart City</option>
+              <option value="energy">Énergie &amp; utilities</option>
+              <option value="other">Autre</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Décrivez brièvement votre projet</label>
+            <textarea id="message" name="message" rows="4" placeholder="Parlez-nous de vos objectifs, de votre timing et de votre périmètre."></textarea>
+          </div>
+
+          <p class="form-help">
+            En envoyant ce formulaire, vous acceptez d’être contacté pour en savoir plus sur NovaIoT.
+          </p>
+
+          <button type="submit" class="btn">Envoyer la demande</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <span class="brand-logo">◎</span>
+          <span class="brand-name">NovaIoT</span>
+          <p>Connecter, analyser, automatiser.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#platform">Plateforme</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#smarthome">Smart Home</a>
+          <a href="#resources">Ressources</a>
+        </div>
+        <div class="footer-meta">
+          <p>© <span id="year"></span> NovaIoT. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
